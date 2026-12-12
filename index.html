@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta_title">РЕСТОРАЦІЯ КОЦУРА</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</a>
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav-panel" hidden>
+      <nav aria-label="Мобільна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="hero_eyebrow">Ресторан в Україні</span>
+          <h1 data-i18n="hero_title">РЕСТОРАЦІЯ КОЦУРА</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Заклад громадського харчування з помірним чеком та рейтингом 4.4 на основі 27 відгуків.</p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+            <a href="contacts.html" class="btn btn-outline" data-i18n="btn_contacts">Контакти та карта</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/photo-01.jpg" alt="РЕСТОРАЦІЯ КОЦУРА інтер'єр" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric-card">
+          <span class="metric-value">4.4</span>
+          <span class="metric-label" data-i18n="metric_rating">Рейтинг на Google Maps</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">27</span>
+          <span class="metric-label" data-i18n="metric_reviews">Відгуків відвідувачів</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">200–400 ₴</span>
+          <span class="metric-label" data-i18n="metric_price">Ціновий діапазон</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-intro">
+      <div class="container narrow-container">
+        <h2 data-i18n="intro_heading">Формати обслуговування</h2>
+        <p data-i18n="intro_text">Заклад пропонує відвідувачам варіанти послуг: їжа в закладі, їжа із собою та доставка. Простір підходить для групового відпочинку, швидкого перекусу, кави або спокійного проведення часу наодинці.</p>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-layout">
+        <div class="cta-text">
+          <h2 data-i18n="cta_heading">Плануєте візит?</h2>
+          <p data-i18n="cta_desc">Ознайомтеся з розкладом роботи та точним розташуванням на сторінці контактів.</p>
+        </div>
+        <div class="cta-action">
+          <a href="contacts.html" class="btn btn-primary" data-i18n="cta_btn">Відкрити контакти</a>
+        </div>
+      </div>
+    </section>
+  <section class="reserve-call"><a class="reserve-submit" href="booking.html"><span data-booking-i18n="1">Забронювати столик</span></a></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-footer" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</p>
+        <p class="footer-address" data-i18n="footer_address">вулиця Галицька, 21, Бучач, Тернопільська область, Україна, 48400</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script src="assets/ui.js"></script>
+</body>
+</html>
