@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="menu_meta_title">Меню — РЕСТОРАЦІЯ КОЦУРА</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</a>
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" class="active" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav-panel" hidden>
+      <nav aria-label="Мобільна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container narrow-container">
+      <h1 class="page-title" data-i18n="menu_heading">Меню та зручності</h1>
+      
+      <div class="notice-box">
+        <p data-i18n="menu_not_published">Позиції меню наразі не опубліковані в Google Maps або не вдалося отримати їх перелік. Ви можете перевірити актуальну інформацію безпосередньо на карті.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=%D0%A0%D0%95%D0%A1%D0%A2%D0%9E%D0%A0%D0%90%D0%A6%D0%86%D0%AF%20%D0%9A%D0%9E%D0%A3%D0%A0%D0%90&query_place_id=ChIJ3eOaeAoDMUcRLJC2qhW4DFA" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_gmaps">Відкрити Google Maps</a>
+      </div>
+
+      <section class="amenities-section">
+        <h2 data-i18n="amenities_heading">Зручності та особливості закладу</h2>
+        <ul class="amenities-grid">
+          <li data-i18n="amenity_1">Варіанти послуги: Доставка</li>
+          <li data-i18n="amenity_2">Варіанти послуги: Їжа із собою</li>
+          <li data-i18n="amenity_3">Варіанти послуги: Їжа в закладі</li>
+          <li data-i18n="amenity_4">Що тут популярне: Можна поїсти наодинці</li>
+          <li data-i18n="amenity_5">Пропозиції: Кава</li>
+          <li data-i18n="amenity_6">Пропозиції: Можна швидко перекусити</li>
+          <li data-i18n="amenity_7">Атмосфера: Повсякденний одяг</li>
+          <li data-i18n="amenity_8">Атмосфера: Тихе місце</li>
+          <li data-i18n="amenity_9">Клієнти: Груповий відпочинок</li>
+          <li data-i18n="amenity_10">Діти: Підходить для дітей</li>
+          <li data-i18n="amenity_11">Паркувальний майданчик: Безкоштовна парковка на вулиці</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-footer" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</p>
+        <p class="footer-address" data-i18n="footer_address">вулиця Галицька, 21, Бучач, Тернопільська область, Україна, 48400</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script src="assets/ui.js"></script>
+</body>
+</html>
