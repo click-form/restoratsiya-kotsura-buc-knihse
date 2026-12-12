@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="contacts_meta_title">Контакти — РЕСТОРАЦІЯ КОЦУРА</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</a>
+      <nav class="desktop-nav" aria-label="Головна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav-panel" hidden>
+      <nav aria-label="Мобільна навігація">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container narrow-container">
+      <h1 class="page-title" data-i18n="contacts_heading">Контакти та розклад</h1>
+      
+      <div class="contacts-grid">
+        <div class="contact-info-card">
+          <h2 data-i18n="contacts_address_title">Адреса</h2>
+          <p data-i18n="footer_address">вулиця Галицька, 21, Бучач, Тернопільська область, Україна, 48400</p>
+          <p class="location-note" data-i18n="location_note">Заклад розташований у центрі міста, біля парку. Наявна безкоштовна парковка на вулиці.</p>
+          
+          <h2 data-i18n="contacts_phone_title">Телефон</h2>
+          <p><a href="tel:+380636562300" class="contact-phone">+380 63 656 2300</a></p>
+          
+          <div class="map-action">
+            <a href="https://www.google.com/maps/search/?api=1&query=%D0%A0%D0%95%D0%A1%D0%A2%D0%9E%D0%A0%D0%90%D0%A6%D0%86%D0%AF%20%D0%9A%D0%9E%D0%A6%D0%A3%D0%A0%D0%90&query_place_id=ChIJ3eOaeAoDMUcRLJC2qhW4DFA" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_route">Прокласти маршрут на Google Maps</a>
+          </div>
+        </div>
+
+        <div class="hours-card">
+          <h2 data-i18n="hours_heading">Графік роботи</h2>
+          <table class="hours-table">
+            <tr>
+              <td data-i18n="day_mon">Понеділок</td>
+              <td>11:00 – 21:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_tue">Вівторок</td>
+              <td>11:00 – 21:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_wed">Середа</td>
+              <td>11:00 – 21:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_thu">Четвер</td>
+              <td>11:00 – 21:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_fri">П'ятниця</td>
+              <td>11:00 – 21:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_sat">Субота</td>
+              <td>12:00 – 22:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_sun">Неділя</td>
+              <td>11:00 – 22:00</td>
+            </tr>
+          </table>
+          <p class="hours-note" data-i18n="hours_note">Рекомендуємо перевіряти актуальний графік перед візитом через офіційну картку Google Maps.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-footer" data-i18n="brand_name">РЕСТОРАЦІЯ КОЦУРА</p>
+        <p class="footer-address" data-i18n="footer_address">вулиця Галицька, 21, Бучач, Тернопільська область, Україна, 48400</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про заклад</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script src="assets/ui.js"></script>
+</body>
+</html>
